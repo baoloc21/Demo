@@ -1,0 +1,33 @@
+.todo-item{
+  text-align: center;
+  padding: 10px;
+}
+.todo-item-container{
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+.input-task{
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+.container{
+  display: flex;
+ 
+}
+.main-container{
+   flex: 2;
+  max-width: 600px;
+  padding: 20px;
+  background-color: beige;
+}
+.filter-panel{
+  flex: 1;
+}
